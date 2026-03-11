@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-color: #ffffff;
+    color: #222222;
+    line-height: 1.5;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background-color: #2d3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 20px 18px 20px;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+header .subtitle {
+    font-size: 12px;
+    color: #cccccc;
+    font-weight: normal;
+}
+
+main {
+    max-width: 100%;
+    padding: 0 20px;
+    background-color: #ffffff;
+}
+
+section {
+    padding: 14px 0 10px 0;
+}
+
+section h2 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 6px;
+}
+
+section hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin-bottom: 10px;
+}
+
+#personal-info p {
+    font-size: 12px;
+    margin-bottom: 2px;
+    color: #222222;
+}
+
+#personal-info .label {
+    font-weight: bold;
+    color: #222222;
+}
+
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+#education table thead tr {
+    background-color: #dde3ea;
+}
+
+#education table th {
+    text-align: left;
+    padding: 5px 8px;
+    font-weight: bold;
+    color: #222222;
+    border: 1px solid #cccccc;
+    font-size: 12px;
+}
+
+#education table td {
+    padding: 5px 8px;
+    border: 1px solid #cccccc;
+    color: #222222;
+    font-size: 12px;
+}
+
+#education table tbody tr:nth-child(even) {
+    background-color: #f7f8fa;
+}
+
+#education table td a {
+    color: #0066cc;
+}
+
+#skills ul {
+    list-style-type: disc;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#skills ul li {
+    margin-bottom: 2px;
+    color: #222222;
+}
+
+#hobbies ul {
+    list-style-type: disc;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#hobbies ul li {
+    margin-bottom: 2px;
+    color: #222222;
+}
+
+#projects ul {
+    list-style-type: disc;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#projects ul li {
+    margin-bottom: 2px;
+    color: #222222;
+}
+
+#contact p {
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: #222222;
+}
+
+#contact p a {
+    color: #0066cc;
+}
+
+footer {
+    background-color: #2d3e50;
+    color: #cccccc;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 11px;
+    margin-top: 16px;
+}
